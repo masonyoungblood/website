@@ -180,7 +180,17 @@ Fall 2015 --  Spring 2016
 
 ## **JOURNAL ARTICLES**
 
-(#emph[n] = 23)
+(#emph[n] = 24)
+
+
+
+## **Dynamics of collective creativity in AI art competitions**
+
+2026
+
+M. Youngblood, J. Nusz, J. Simon
+
+[https://doi.org/10.1093/pnasnexus/pgag369](https://doi.org/https://doi.org/10.1093/pnasnexus/pgag369) (PNAS Nexus)
 
 
 
@@ -442,7 +452,7 @@ M. Youngblood, Y. Ozaki, P.E. Savage
 
 ## **PREPRINTS**
 
-(#emph[n] = 7)
+(#emph[n] = 6)
 
 
 
@@ -463,16 +473,6 @@ M. Youngblood
 M. Youngblood, K. Mudd, M. Anglada-Tort, C. Jones, E. Miu, D. Omigie, M. Schedel
 
 [https://doi.org/10.48550/arXiv.2609.02620](https://doi.org/https://doi.org/10.48550/arXiv.2609.02620) (arXiv)
-
-
-
-## **Dynamics of collective creativity in AI art competitions**
-
-2026
-
-M. Youngblood, J. Nusz, J. Simon
-
-[https://doi.org/10.48550/arXiv.2605.17141](https://doi.org/https://doi.org/10.48550/arXiv.2605.17141) (arXiv)
 
 
 

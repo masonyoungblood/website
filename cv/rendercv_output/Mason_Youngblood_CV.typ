@@ -77,8 +77,8 @@
   entries-highlights-space-between-bullet-and-text: 0.5em,
   date: datetime(
     year: 2026,
-    month: 9,
-    day: 18,
+    month: 11,
+    day: 3,
   ),
 )
 
@@ -369,7 +369,24 @@
   [
   ],
   main-column-second-row: [
-    (#emph[n] = 23)
+    (#emph[n] = 24)
+    
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[Dynamics of collective creativity in AI art competitions]
+    
+  ],
+  [
+    2026
+    
+  ],
+  main-column-second-row: [
+    M. Youngblood, J. Nusz, J. Simon
+    
+    #link("https://doi.org/https://doi.org/10.1093/pnasnexus/pgag369")[https:\/\/doi.org\/10.1093\/pnasnexus\/pgag369] (PNAS Nexus)
     
   ],
 )
@@ -820,7 +837,7 @@
   [
   ],
   main-column-second-row: [
-    (#emph[n] = 7)
+    (#emph[n] = 6)
     
   ],
 )
@@ -855,23 +872,6 @@
     M. Youngblood, K. Mudd, M. Anglada-Tort, C. Jones, E. Miu, D. Omigie, M. Schedel
     
     #link("https://doi.org/https://doi.org/10.48550/arXiv.2609.02620")[https:\/\/doi.org\/10.48550\/arXiv.2609.02620] (arXiv)
-    
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[Dynamics of collective creativity in AI art competitions]
-    
-  ],
-  [
-    2026
-    
-  ],
-  main-column-second-row: [
-    M. Youngblood, J. Nusz, J. Simon
-    
-    #link("https://doi.org/https://doi.org/10.48550/arXiv.2605.17141")[https:\/\/doi.org\/10.48550\/arXiv.2605.17141] (arXiv)
     
   ],
 )

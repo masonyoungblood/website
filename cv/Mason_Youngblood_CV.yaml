@@ -164,7 +164,15 @@ cv:
     publications:
     - title: JOURNAL ARTICLES
       authors:
-      - (*n* = 23)
+      - (*n* = 24)
+    - title: Dynamics of collective creativity in AI art competitions
+      authors:
+      - M. Youngblood
+      - J. Nusz
+      - J. Simon
+      journal: PNAS Nexus
+      date: '2026'
+      doi: https://doi.org/10.1093/pnasnexus/pgag369
     - title: 'NEW INC Y12 Creative Science: Alakaʻi 1777—using immersive sound to
         communicate the nonhuman cultural extinction crisis'
       authors:
@@ -370,7 +378,7 @@ cv:
       doi: https://doi.org/10.1093/oxfordhb/9780198869252.013.42
     - title: PREPRINTS
       authors:
-      - (*n* = 7)
+      - (*n* = 6)
     - title: 'Simulation-based inference for cultural evolution: a tutorial with baby
         name data'
       authors:
@@ -390,14 +398,6 @@ cv:
       journal: arXiv
       date: '2026'
       doi: https://doi.org/10.48550/arXiv.2609.02620
-    - title: Dynamics of collective creativity in AI art competitions
-      authors:
-      - M. Youngblood
-      - J. Nusz
-      - J. Simon
-      journal: arXiv
-      date: '2026'
-      doi: https://doi.org/10.48550/arXiv.2605.17141
     - title: 'Synchronised group singing enhances social bonding more than group conversation
         or recitation does: A Registered Report across 30 languages'
       authors:
