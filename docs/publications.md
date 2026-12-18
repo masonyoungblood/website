@@ -2,6 +2,8 @@
 
 ## Journal Articles
 
+* **Youngblood, M.**, Gorman, S., Davis, I., Aalto, T., Baldwin, T., Gorman, J., & Scales, D.A. (2026). Community-oriented motivational interviewing does not significantly shift reproductive health discourse in a quasi-experimental field study on TikTok. *Harvard Kennedy School Misinformation Review*. [https://doi.org/10.37016/mr-2020-218](https://doi.org/10.37016/mr-2020-218)
+
 * **Youngblood, M.**, Nusz, J., & Simon, J. (2026). Dynamics of collective creativity in AI art competitions. *PNAS Nexus*, *5*(11), pgag369. [https://doi.org/10.1093/pnasnexus/pgag369](https://doi.org/10.1093/pnasnexus/pgag369)
 
 * **Youngblood, M.** (2026). NEW INC Y12 Creative Science: Alakaʻi 1777—using immersive sound to communicate the nonhuman cultural extinction crisis. *Biotechnology Design*. [https://doi.org/10.1017/S2977905726100109](https://doi.org/10.1017/S2977905726100109)

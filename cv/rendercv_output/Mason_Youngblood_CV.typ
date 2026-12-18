@@ -77,8 +77,8 @@
   entries-highlights-space-between-bullet-and-text: 0.5em,
   date: datetime(
     year: 2026,
-    month: 11,
-    day: 3,
+    month: 12,
+    day: 18,
   ),
 )
 
@@ -369,7 +369,24 @@
   [
   ],
   main-column-second-row: [
-    (#emph[n] = 24)
+    (#emph[n] = 25)
+    
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[Community-oriented motivational interviewing does not significantly shift reproductive health discourse in a quasi-experimental field study on TikTok]
+    
+  ],
+  [
+    2026
+    
+  ],
+  main-column-second-row: [
+    M. Youngblood, S. Gorman, I. Davis, T. Aalto, T. Baldwin, J. Gorman, D.A. Scales
+    
+    #link("https://doi.org/https://doi.org/10.37016/mr-2020-218")[https:\/\/doi.org\/10.37016\/mr-2020-218] (Harvard Kennedy School Misinformation Review)
     
   ],
 )

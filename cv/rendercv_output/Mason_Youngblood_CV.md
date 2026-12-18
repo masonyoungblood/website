@@ -180,7 +180,17 @@ Fall 2015 --  Spring 2016
 
 ## **JOURNAL ARTICLES**
 
-(#emph[n] = 24)
+(#emph[n] = 25)
+
+
+
+## **Community-oriented motivational interviewing does not significantly shift reproductive health discourse in a quasi-experimental field study on TikTok**
+
+2026
+
+M. Youngblood, S. Gorman, I. Davis, T. Aalto, T. Baldwin, J. Gorman, D.A. Scales
+
+[https://doi.org/10.37016/mr-2020-218](https://doi.org/https://doi.org/10.37016/mr-2020-218) (Harvard Kennedy School Misinformation Review)
 
 
 

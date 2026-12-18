@@ -164,7 +164,20 @@ cv:
     publications:
     - title: JOURNAL ARTICLES
       authors:
-      - (*n* = 24)
+      - (*n* = 25)
+    - title: Community-oriented motivational interviewing does not significantly shift
+        reproductive health discourse in a quasi-experimental field study on TikTok
+      authors:
+      - M. Youngblood
+      - S. Gorman
+      - I. Davis
+      - T. Aalto
+      - T. Baldwin
+      - J. Gorman
+      - D.A. Scales
+      journal: Harvard Kennedy School Misinformation Review
+      date: '2026'
+      doi: https://doi.org/10.37016/mr-2020-218
     - title: Dynamics of collective creativity in AI art competitions
       authors:
       - M. Youngblood
